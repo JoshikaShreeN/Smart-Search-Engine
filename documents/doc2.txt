@@ -1,0 +1,2 @@
+Search engines use inverted index
+Google search is fast
